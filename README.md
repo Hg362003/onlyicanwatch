@@ -105,4 +105,4 @@ This project is licensed under the ISC License.
 
 ## Support
 
-If you encounter any issues or have questions, please open an issue on GitHub. 
+If you encounter any issues or have questions, please open an issue on GitHub. # onlyicanwatch
